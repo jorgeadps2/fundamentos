@@ -1,0 +1,68 @@
+# 1- Escreva uma programa que lê dois nomes e retorne uma string 
+# formatada no formato "ÚltimoNome, PrimeiroNome".
+# 2- Inverta a ordem das palavras em uma string fornecida.
+# 3-Verifique se uma string fornecida é um palíndromo _
+# (pode ser lida da mesma forma de trás para frente).
+# Programa: Formatar nomes no formato "ÚltimoNome, PrimeiroNome"
+
+# Programa: Manipulação de Strings em Python
+# Autor: Jorge Alberto de Paula
+# Objetivo: Praticar leitura, formatação e análise de strings
+
+# -------------------------------
+# 1️⃣ Ler dois nomes e retornar no formato "ÚltimoNome, PrimeiroNome"
+# -------------------------------
+
+# Lê o primeiro nome do usuário
+primeiro_nome = input("Digite o primeiro nome: ")
+
+# Lê o último nome do usuário
+ultimo_nome = input("Digite o último nome: ")
+
+# Formata o resultado no formato desejado
+nome_formatado = f"{ultimo_nome}, {primeiro_nome}"
+
+# Exibe o nome formatado
+print("Nome formatado:", nome_formatado)
+
+
+# -------------------------------
+# 2️⃣ Inverter a ordem das palavras em uma string fornecida
+# -------------------------------
+
+# Lê uma frase qualquer
+frase = input("\nDigite uma frase para inverter a ordem das palavras: ")
+
+# Divide a frase em palavras (gera uma lista)
+palavras = frase.split()
+
+# Inverte a ordem das palavras com slicing [::-1]
+palavras_invertidas = palavras[::-1]
+
+# Junta novamente as palavras em uma string
+frase_invertida = " ".join(palavras_invertidas)
+
+# Exibe a frase com as palavras invertidas
+print("Frase com palavras invertidas:", frase_invertida)
+
+
+# -------------------------------
+# 3️⃣ Verificar se uma string é um palíndromo
+# -------------------------------
+
+# Lê uma palavra para verificar se é palíndromo
+texto = input("\nDigite uma palavra para verificar se é um palíndromo: ")
+
+# Remove espaços e converte para minúsculas para comparação justa
+texto_limpo = texto.replace(" ", "").lower()
+
+# Verifica se a palavra é igual ao seu inverso
+if texto_limpo == texto_limpo[::-1]:
+    print("É um palíndromo!")
+else:
+    print("Não é um palíndromo.")
+
+# -------------------------------
+# Fim do programa
+# -------------------------------
+print("\n--- Apostila: Python Desenvolvedor ---")
